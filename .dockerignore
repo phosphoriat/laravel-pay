@@ -1,0 +1,14 @@
+**
+!app/
+!artisan
+!bootstrap/
+bootstrap/cache/
+!composer.json
+!composer.lock
+!config/
+!database/
+database/*.sqlite*
+!docker/test.sh
+!phpunit.xml
+!routes/
+!tests/
